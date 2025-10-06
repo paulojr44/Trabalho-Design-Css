@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" type="text/css" href="estilo.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JR Imóveis</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body id="top">
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">
+        <a href="#top">
+          <i class="bi bi-house-door-fill"></i> JR Imóveis
+        </a>
+      </h1>
+      <nav class="main-nav" aria-label="Menu principal">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#aluguel">Aluguel</a></li>
+          <li><a href="#venda">Venda</a></li>
+          <li><a href="#contato">Contato</a></li> 
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="section section-hero text-center">
+      <div class="container">
+        <h2 class="hero-title mb-4">Encontre a casa perfeita para morar</h2>
+        <p class="lead mb-3">Casa Destaque</p>
+
+        <img src="imagens/casainicio.webp" alt="Casa destaque" style="width:90%; border-radius:15px; margin:10px 0;">
+
+        <div class="row justify-content-center mt-4">
+          <div class="col-md-4 col-sm-6 mb-3">
+            <img src="imagens/interiorCasaInicio.avif" alt="Interior moderno" class="img-fluid img-hero-casa">
+            <p class="mt-2">Ambientes modernos e bem iluminados.</p>
+          </div>
+          <div class="col-md-4 col-sm-6 mb-3">
+            <img src="imagens/piscinaCasaInicio.jpg" alt="Área externa com piscina" class="img-fluid img-hero-casa">
+            <p class="mt-2">Áreas externas perfeitas para lazer e conforto.</p>
+          </div>
+        </div>
+
+        <a href="#aluguel" class="btn btn-primary btn-lg mt-4">Aluguéis Disponíveis</a>
+        <a href="#venda" class="btn btn-primary btn-lg mt-4">Vendas Disponíveis</a>
+
+        <p class="voltar-topo mt-5">
+          <a href="#top">☝️ Voltar para o topo ☝️</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="aluguel" class="section section-gallery text-center">
+      <div class="container">
+        <h2 class="section-title">Casas disponíveis</h2>
+        <p class="section-intro">Confira algumas opções de imóveis para aluguel.</p>
+
+        <div class="cards-grid">
+          <article class="card">
+            <img src="imagens/casa1.jpg" alt="Casa 1">
+            <div class="card-body">
+              <h3>Casa 1</h3>
+              <p>3 quartos, piscina e garagem - R$ 3.500/mês</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="imagens/casa2.jpeg" alt="Casa 2">
+            <div class="card-body">
+              <h3>Casa 2</h3>
+              <p>2 quartos, perto da praia - R$ 2.200/mês</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="imagens/casa3.webp" alt="Casa 3">
+            <div class="card-body">
+              <h3>Casa 3</h3>
+              <p>4 quartos, bairro nobre - R$ 5.800/mês</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="imagens/casa4.jpeg" alt="Casa 4">
+            <div class="card-body">
+              <h3>Casa 4</h3>
+              <p>2 quartos, ideal para casal - R$ 1.900/mês</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="imagens/casa5.jpg" alt="Casa 5">
+            <div class="card-body">
+              <h3>Casa 5</h3>
+              <p>Casa rústica com quintal - R$ 2.800/mês</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="imagens/casa6.webp" alt="Casa 6">
+            <div class="card-body">
+              <h3>Casa 6</h3>
+              <p>Moderna, bem localizada - R$ 4.000/mês</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="voltar-topo mt-5">
+          <a href="#top">☝️ Voltar para o topo ☝️</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato" class="site-footer">
+    <div class="container">
+      <p>Email: junior.jr28@gmail.com | Telefone: (53) 98414-8013</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('ano').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html> 
+
+
